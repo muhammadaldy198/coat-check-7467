@@ -23,3 +23,7 @@ or to `MAKEFUN_OUTPUT_DIR` when set. Pure standard library,
 deterministic.
 
 Tests: `python3 -m unittest test_entry.py -v`
+
+Celebration note: the ticket stub is the souvenir, so keep it in a
+pocket until the claim moment passes, then pin it somewhere visible
+as proof that a stranger once handed your own coat back to you.
